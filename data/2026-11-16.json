@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-16",
+  "fetched_at": "2026-11-16T09:54:38+09:00",
+  "source": "https://github.com/trending?since=weekly",
+  "repos": [
+    {
+      "rank": 1,
+      "repo": "meta/astryx",
+      "url": "https://github.com/meta/astryx",
+      "description": "An open source design system that's fully customizable and agent ready",
+      "language": "TypeScript",
+      "stars_total": 28865,
+      "forks_total": 2253,
+      "stars_this_week": 13501
+    },
+    {
+      "rank": 2,
+      "repo": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "language": "Python",
+      "stars_total": 195367,
+      "forks_total": 22963,
+      "stars_this_week": 6077
+    },
+    {
+      "rank": 3,
+      "repo": "sherlock-project/sherlock",
+      "url": "https://github.com/sherlock-project/sherlock",
+      "description": "Hunt down social media accounts by username across social networks",
+      "language": "Python",
+      "stars_total": 112484,
+      "forks_total": 12989,
+      "stars_this_week": 10412
+    },
+    {
+      "rank": 4,
+      "repo": "backnotprop/plannotator",
+      "url": "https://github.com/backnotprop/plannotator",
+      "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
+      "language": "TypeScript",
+      "stars_total": 11833,
+      "forks_total": 1082,
+      "stars_this_week": 1719
+    },
+    {
+      "rank": 5,
+      "repo": "vercel-labs/agent-browser",
+      "url": "https://github.com/vercel-labs/agent-browser",
+      "description": "Browser automation CLI for AI agents",
+      "language": "Rust",
+      "stars_total": 51624,
+      "forks_total": 3608,
+      "stars_this_week": 4217
+    },
+    {
+      "rank": 6,
+      "repo": "ZhuLinsen/daily_stock_analysis",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "language": "Python",
+      "stars_total": 72507,
+      "forks_total": 57572,
+      "stars_this_week": 4548
+    },
+    {
+      "rank": 7,
+      "repo": "we-promise/sure",
+      "url": "https://github.com/we-promise/sure",
+      "description": "The personal finance app for everyone (by everyone)",
+      "language": "Ruby",
+      "stars_total": 15712,
+      "forks_total": 1374,
+      "stars_this_week": 4556
+    },
+    {
+      "rank": 8,
+      "repo": "milind-soni/OpenMausBot",
+      "url": "https://github.com/milind-soni/OpenMausBot",
+      "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
+      "language": "TypeScript",
+      "stars_total": 23408,
+      "forks_total": 3252,
+      "stars_this_week": 5463
+    },
+    {
+      "rank": 9,
+      "repo": "google/elephant-goldfish-model",
+      "url": "https://github.com/google/elephant-goldfish-model",
+      "description": "Open-source plugin for designing and reviewing software with agents",
+      "language": "Python",
+      "stars_total": 19771,
+      "forks_total": 1462,
+      "stars_this_week": 5060
+    },
+    {
+      "rank": 10,
+      "repo": "google-deepmind/mujoco",
+      "url": "https://github.com/google-deepmind/mujoco",
+      "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
+      "language": "C++",
+      "stars_total": 18073,
+      "forks_total": 2215,
+      "stars_this_week": 1922
+    },
+    {
+      "rank": 11,
+      "repo": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "language": "JavaScript",
+      "stars_total": 117947,
+      "forks_total": 12341,
+      "stars_this_week": 3889
+    }
+  ]
+}
